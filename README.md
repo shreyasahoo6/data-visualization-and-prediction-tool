@@ -43,10 +43,9 @@ data-analyzer-app/
 To run this application on your local machine, follow these steps:
 
 1. **Clone the repository:**  
-   git clone https://github.com/pokhriyal-anmol/data-analyzer-app.git  
+   git clone https://github.com/shreyasahoo6/data-analyzer-app.git  
    cd data-analyzer-app
 
-   *(Remember to replace pokhriyal-anmol with your GitHub username and data-analyzer-app with your actual repository name.)*  
 2. Create and activate a Python virtual environment:  
    It's highly recommended to use a virtual environment to manage project dependencies.  
    python \-m venv venv
@@ -122,7 +121,7 @@ Contributions are highly welcome\! If you have suggestions for improvements, fin
 
 This project is licensed under the **MIT License**. See the LICENSE file for full details.
 
-## **Copyright (c) 2024 Anmol Pokhriyal**
+## **Copyright (c) 2024 Shreya Sahoo**
 
 ## **Acknowledgments**
 
